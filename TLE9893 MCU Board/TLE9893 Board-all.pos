@@ -1,0 +1,30 @@
+### Footprint positions - created on 2026-05-20T07:45:45 ###
+### Printed by KiCad version 10.0.0
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val          Package                                      PosX       PosY       Rot  Side
+CPS3      220nF        C_0603_1608Metric                         44.5600   -79.8000  -90.0000  top
+CPS4      220nF        C_0603_1608Metric                         43.8300   -87.2650  -90.0000  top
+CVAREF2   100nF        C_0805_2012Metric                         74.5100   -60.6500    0.0000  top
+CVCAN2    1.5µF        C_1206_3216Metric                         45.4900   -61.4600  180.0000  top
+CVCP2     470nF        C_1206_3216Metric                         45.9300   -76.9000    0.0000  top
+CVDDC3    100nF        C_0805_2012Metric                         61.5900   -68.5900    0.0000  top
+CVDDC4    330pF        C_0402_1005Metric                         61.6200   -65.8000    0.0000  top
+CVDDEX3   1.5µF        C_1206_3216Metric                         50.8200   -61.7400    0.0000  top
+CVDDEXT2  100nF        C_0805_2012Metric                         50.7100   -65.5100    0.0000  top
+CVDDP4    100nF        C_0805_2012Metric                         57.7300   -64.8200    0.0000  top
+CVDDP5    1.5µF        C_1206_3216Metric                         57.8000   -61.3400    0.0000  top
+CVDDP6    100nF        C_0805_2012Metric                         54.9700   -85.4900    0.0000  top
+CVDH2     1nF          C_0603_1608Metric                         50.3900   -76.2800    0.0000  top
+CVS2      100nF        C_0805_2012Metric                         49.7400   -73.8600    0.0000  top
+CX3       10pF         C_0402_1005Metric                         67.4600   -65.7400    0.0000  top
+CX4       10pF         C_0402_1005Metric                         65.1400   -65.8000  180.0000  top
+J5        Conn_01x16   PinHeader_1x16_P2.54mm_Vertical           41.1000   -98.9300  180.0000  top
+J6        Conn_01x16   PinHeader_1x16_P2.54mm_Vertical           41.1300   -57.1700   90.0000  top
+J7        Conn_01x16   PinHeader_1x16_P2.54mm_Vertical           79.2000  -102.5900  -90.0000  top
+J8        Conn_01x16   PinHeader_1x16_P2.54mm_Vertical           79.2400   -60.8300    0.0000  top
+J9        Programming  PinSocket_2x05_P2.54mm_Vertical           66.5600   -96.8800  -90.0000  top
+Q2        16MHz        Crystal_SMD_WE_CFPX-218-4Pin_2.5x2.0mm    66.1250   -63.6350  180.0000  top
+RXO2      100Ω         R_0603_1608Metric                         64.3900   -60.8100  180.0000  top
+U2        ~            LQFP-64-1EP_10x10mm_P0.5mm_EP5x5mm        62.4300   -78.9200    0.0000  top
+## End
